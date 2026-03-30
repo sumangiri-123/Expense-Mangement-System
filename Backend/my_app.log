@@ -1,0 +1,558 @@
+2026-03-28 18:26:20,791 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-28 18:26:20,825 - INFO - fetch_expenses_for_date called with 2024-08-07
+2026-03-28 18:26:34,836 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-28 18:26:34,870 - INFO - fetch_expenses_for_date called with 2024-08-07
+2026-03-28 18:32:53,813 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-28 18:32:53,845 - INFO - fetch_expenses_for_date called with 2024-08-07
+2026-03-29 19:20:24,415 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:20:33,045 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:20:33,713 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:20:34,265 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:20:34,808 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:22:03,038 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:28:26,906 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:28:52,869 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:28:54,352 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:28:55,081 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:28:55,690 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:29:03,070 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:29:06,025 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:29:06,458 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:29:06,706 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:30:20,912 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:30:51,990 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:33:02,242 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:33:23,526 - INFO - fetch_expenses_for_date called with 2026-08-02
+2026-03-29 19:33:34,752 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:34:01,428 - INFO - fetch_expenses_for_date called with 2026-08-02
+2026-03-29 19:35:29,568 - INFO - fetch_expenses_for_date called with 2024-08-08
+2026-03-29 19:35:37,469 - INFO - fetch_expenses_for_date called with 2024-08-24
+2026-03-29 19:49:15,410 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:50:51,444 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:51:16,908 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:51:40,409 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 19:52:26,106 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:00:53,275 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:00:57,113 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:01:12,214 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:01:14,099 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:01:23,148 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:01:40,743 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:01:58,990 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:07:35,327 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:07:52,330 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:08:10,725 - INFO - fetch_expenses_for_date called with 2024-03-13
+2026-03-29 20:09:37,025 - INFO - fetch_expenses_for_date called with 2024-03-13
+2026-03-29 20:09:39,499 - INFO - fetch_expenses_for_date called with 2024-08-13
+2026-03-29 20:09:58,524 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 20:10:58,267 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:14:51,523 - INFO - fetch_expenses_for_date called with 2026-08-24
+2026-03-29 20:15:01,489 - INFO - fetch_expenses_for_date called with 2026-02-24
+2026-03-29 20:15:20,607 - INFO - fetch_expenses_for_date called with 2024-02-04
+2026-03-29 20:15:35,747 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 20:18:47,721 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:19:15,845 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:23:46,166 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 20:24:56,132 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:25:16,628 - INFO - fetch_expenses_for_date called with 2021-08-02
+2026-03-29 20:25:24,606 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 20:29:13,764 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:29:22,908 - INFO - fetch_expenses_for_date called with 2024-03-29
+2026-03-29 20:29:25,122 - INFO - fetch_expenses_for_date called with 2024-02-29
+2026-03-29 20:29:27,315 - INFO - fetch_expenses_for_date called with 2024-02-08
+2026-03-29 20:29:45,031 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 20:31:32,446 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 20:31:35,166 - INFO - fetch_expenses_for_date called with 2024-03-29
+2026-03-29 20:31:38,849 - INFO - fetch_expenses_for_date called with 2024-08-29
+2026-03-29 20:31:41,679 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 20:31:44,896 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 22:03:47,970 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:09:12,849 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:09:52,847 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 22:10:02,269 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:10:10,682 - INFO - fetch_expenses_for_date called with 2024-03-29
+2026-03-29 22:10:13,724 - INFO - fetch_expenses_for_date called with 2024-08-29
+2026-03-29 22:10:16,974 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 22:10:21,580 - INFO - fetch_expenses_for_date called with 2024-08-03
+2026-03-29 22:11:48,908 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:11:54,454 - INFO - fetch_expenses_for_date called with 2026-08-02
+2026-03-29 22:12:02,799 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 22:12:52,527 - INFO - fetch_expenses_for_date called with 2024-08-24
+2026-03-29 22:16:49,528 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:16:49,529 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:16:49,529 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:16:49,530 - INFO - fetch_expenses_for_date called with 2024-08-07
+2026-03-29 22:16:49,531 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:16:55,630 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:17:00,973 - INFO - fetch_expenses_for_date called with 2024-03-29
+2026-03-29 22:17:03,630 - INFO - fetch_expenses_for_date called with 2024-07-29
+2026-03-29 22:17:06,281 - INFO - fetch_expenses_for_date called with 2024-07-07
+2026-03-29 22:17:07,190 - INFO - fetch_expenses_for_date called with 2024-07-08
+2026-03-29 22:17:08,461 - INFO - fetch_expenses_for_date called with 2024-07-27
+2026-03-29 22:17:15,628 - INFO - fetch_expenses_for_date called with 2024-08-27
+2026-03-29 22:17:18,303 - INFO - fetch_expenses_for_date called with 2024-08-07
+2026-03-29 22:18:08,604 - INFO - fetch_expenses_for_date called with 2024-08-07
+2026-03-29 22:18:52,378 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:18:59,377 - INFO - fetch_expenses_for_date called with 2024-03-29
+2026-03-29 22:19:05,027 - INFO - fetch_expenses_for_date called with 2024-02-04
+2026-03-29 22:21:06,688 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:21:26,629 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:25:07,757 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:25:13,681 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:25:28,660 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:25:31,974 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:25:33,989 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:25:37,062 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:25:40,011 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:26:10,249 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:37:22,665 - INFO - fetch_expenses_for_date called with 2026-08-29
+2026-03-29 22:37:25,645 - INFO - fetch_expenses_for_date called with 2026-08-02
+2026-03-29 22:37:52,101 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:38:02,201 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 22:39:12,757 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:39:22,706 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 22:41:29,109 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:41:33,736 - INFO - fetch_expenses_for_date called with 2026-08-29
+2026-03-29 22:41:36,549 - INFO - fetch_expenses_for_date called with 2026-08-02
+2026-03-29 22:41:40,111 - INFO - fetch_expenses_for_date called with 2023-08-02
+2026-03-29 22:41:40,846 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 22:45:58,746 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:46:02,672 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:46:07,985 - INFO - fetch_expenses_for_date called with 2024-03-29
+2026-03-29 22:46:09,930 - INFO - fetch_expenses_for_date called with 2024-08-29
+2026-03-29 22:46:12,570 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 22:57:12,770 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 22:58:07,580 - INFO - fetch_expenses_for_date called with 2024-03-29
+2026-03-29 22:58:09,669 - INFO - fetch_expenses_for_date called with 2024-08-29
+2026-03-29 22:58:13,259 - INFO - fetch_expenses_for_date called with 2024-08-07
+2026-03-29 23:13:25,495 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 23:13:32,224 - INFO - fetch_expenses_for_date called with 2024-03-29
+2026-03-29 23:13:34,435 - INFO - fetch_expenses_for_date called with 2024-08-29
+2026-03-29 23:13:37,355 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 23:14:46,363 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-29 23:15:00,304 - INFO - fetch_expenses_for_date called with 2024-08-07
+2026-03-29 23:16:30,142 - INFO - fetch_expenses_for_date called with 2024-08-07
+2026-03-29 23:16:32,951 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-29 23:17:20,415 - INFO - fetch_expenses_for_date called with 2024-08-07
+2026-03-30 00:57:53,217 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 00:58:56,282 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:00:02,816 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:00:05,878 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:00:06,624 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:00:07,231 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:00:07,837 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:00:49,481 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:01:44,634 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:02:05,450 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:03:04,401 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:04:21,339 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:04:41,612 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:05:46,800 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:05:49,644 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:05:51,812 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:05:53,264 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:06:25,707 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:07:28,426 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:07:44,289 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:08:38,749 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:08:46,915 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:13:24,059 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:13:40,233 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:14:00,015 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:14:24,330 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:14:51,552 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:15:02,666 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:15:39,407 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:15:46,954 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:16:16,120 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:16:17,534 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:16:18,069 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:16:18,441 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:16:18,698 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:16:18,938 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:16:19,186 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:16:19,435 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:16:20,771 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:16:23,362 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:16:25,265 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:16:25,777 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:16:26,074 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:16:59,694 - INFO - fetch_expenses_for_date called with 2024-02-08
+2026-03-30 01:17:04,766 - INFO - fetch_expenses_for_date called with 2024-08-08
+2026-03-30 01:17:06,882 - INFO - fetch_expenses_for_date called with 2024-08-04
+2026-03-30 01:17:45,093 - INFO - fetch_expenses_for_date called with 2024-08-04
+2026-03-30 01:18:59,243 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:19:16,458 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:19:16,490 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:19:57,473 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:19:57,506 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:19:59,399 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:19:59,440 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:03,054 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:03,104 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:03,292 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:03,339 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:03,493 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:03,538 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:03,675 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:03,727 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:03,880 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:03,926 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:04,513 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:04,555 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:04,797 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:04,841 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:05,115 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:05,160 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:09,118 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:09,166 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:09,410 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:09,454 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:09,643 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:09,680 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:09,877 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:09,920 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:10,332 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:10,372 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:12,946 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:12,976 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:17,362 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:17,405 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:21,201 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:21,230 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:21,532 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:21,574 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:21,809 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:21,850 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:22,069 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:22,112 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:22,306 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:22,348 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:22,533 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:22,574 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:22,795 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:22,834 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:23,276 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:23,318 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:23,674 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:23,714 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:32,496 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:20:32,535 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:24:05,584 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:26:14,468 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:26:14,500 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:26:14,507 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:26:14,520 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:26:14,533 - INFO - insert_expenses_for_date called with 2026-03-30
+2026-03-30 01:27:51,036 - INFO - fetch_expenses_for_date called with 2026-03-29
+2026-03-30 01:29:06,369 - INFO - fetch_expenses_for_date called with 2024-04-08
+2026-03-30 01:29:11,886 - INFO - fetch_expenses_for_date called with 2024-02-08
+2026-03-30 01:29:13,543 - INFO - fetch_expenses_for_date called with 2024-02-04
+2026-03-30 01:29:40,722 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-30 01:29:44,616 - INFO - fetch_expenses_for_date called with 2024-08-03
+2026-03-30 01:29:49,926 - INFO - fetch_expenses_for_date called with 2024-08-04
+2026-03-30 01:30:12,001 - INFO - fetch_expenses_for_date called with 2024-08-04
+2026-03-30 01:30:12,030 - INFO - insert_expenses_for_date called with 2024-08-04
+2026-03-30 01:30:12,059 - INFO - insert_expenses_for_date called with 2024-08-04
+2026-03-30 01:30:12,069 - INFO - insert_expenses_for_date called with 2024-08-04
+2026-03-30 01:30:12,079 - INFO - insert_expenses_for_date called with 2024-08-04
+2026-03-30 01:31:42,056 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-30 01:32:03,304 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:50:27,772 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:50:34,526 - INFO - fetch_expenses_for_date called with 2026-04-30
+2026-03-30 01:50:37,255 - INFO - fetch_expenses_for_date called with 2026-04-02
+2026-03-30 01:50:42,419 - INFO - fetch_expenses_for_date called with 2026-04-08
+2026-03-30 01:50:50,098 - INFO - fetch_expenses_for_date called with 2026-08-08
+2026-03-30 01:50:52,465 - INFO - fetch_expenses_for_date called with 2026-08-02
+2026-03-30 01:50:58,120 - INFO - fetch_expenses_for_date called with 2024-08-02
+2026-03-30 01:51:00,670 - INFO - fetch_expenses_for_date called with 2024-08-03
+2026-03-30 01:51:05,870 - INFO - fetch_expenses_for_date called with 2024-08-04
+2026-03-30 01:51:21,632 - INFO - fetch_expenses_for_date called with 2024-08-04
+2026-03-30 01:52:58,929 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:53:04,932 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 01:53:51,424 - INFO - fetch_expenses_for_date called with 2024-03-02
+2026-03-30 01:53:54,039 - INFO - fetch_expenses_for_date called with 2024-03-02
+2026-03-30 01:53:57,916 - INFO - fetch_expenses_for_date called with 2024-03-04
+2026-03-30 01:54:00,850 - INFO - fetch_expenses_for_date called with 2024-03-04
+2026-03-30 01:54:08,346 - INFO - fetch_expenses_for_date called with 2024-02-08
+2026-03-30 01:54:15,643 - INFO - fetch_expenses_for_date called with 2024-08-03
+2026-03-30 01:54:17,749 - INFO - fetch_expenses_for_date called with 2024-08-04
+2026-03-30 01:54:21,209 - INFO - fetch_expenses_for_date called with 2024-08-04
+2026-03-30 01:56:35,606 - INFO - fetch_expenses_for_date called with 2024-08-04
+2026-03-30 01:56:59,942 - INFO - fetch_expenses_for_date called with 2024-08-04
+2026-03-30 01:59:03,286 - INFO - fetch_expenses_for_date called with 2024-08-04
+2026-03-30 01:59:20,407 - INFO - fetch_expenses_for_date called with 2024-08-04
+2026-03-30 02:54:28,185 - INFO - fetch_expense_summary called with 2024-08-2 and 2024,8,4
+2026-03-30 03:03:15,472 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-05
+2026-03-30 03:14:20,197 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 03:15:49,372 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 03:16:14,365 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 03:20:11,704 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 03:20:11,755 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 03:21:18,158 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 03:21:18,205 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 03:21:46,373 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 03:21:46,419 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 03:22:06,971 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 03:22:07,023 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 03:40:02,362 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 03:40:07,776 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 03:40:07,823 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 03:56:08,615 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-05
+2026-03-30 03:56:28,353 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-05
+2026-03-30 03:56:32,735 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-05
+2026-03-30 03:57:04,687 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-05
+2026-03-30 03:57:12,005 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-05
+2026-03-30 03:57:42,289 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-05
+2026-03-30 03:58:15,799 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-05
+2026-03-30 03:58:41,857 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-05
+2026-03-30 03:59:14,960 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-05
+2026-03-30 04:00:05,989 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:00:10,695 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:00:10,742 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 04:00:19,286 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:00:19,331 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 04:03:41,639 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:03:45,125 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:03:45,173 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 04:07:08,062 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-05
+2026-03-30 04:09:44,233 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-05
+2026-03-30 04:10:27,748 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-05
+2026-03-30 04:11:30,581 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:11:35,615 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:11:35,663 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 04:12:38,228 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:12:42,038 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:12:42,088 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 04:12:55,428 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:12:59,053 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:13:06,645 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:13:13,368 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:13:15,297 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:13:18,565 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:13:21,555 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:13:24,684 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:13:24,734 - INFO - fetch_expense_summary called with 2024-08-02 and 2026-08-03
+2026-03-30 04:19:53,791 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:19:53,842 - INFO - fetch_expense_summary called with 2024-08-02 and 2026-08-03
+2026-03-30 04:21:30,490 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:21:33,956 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:21:34,008 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 04:24:50,978 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:24:56,653 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:24:56,702 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 04:26:28,475 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:26:32,077 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:26:32,126 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 04:27:03,203 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:27:06,516 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:27:06,569 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 04:27:24,268 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:27:27,029 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:27:33,525 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:27:36,028 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:27:38,990 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:27:39,062 - INFO - fetch_expense_summary called with 2026-08-02 and 2026-08-03
+2026-03-30 04:28:24,803 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:28:30,553 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:28:32,812 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:28:37,333 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:28:40,061 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:28:41,860 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:28:41,906 - INFO - fetch_expense_summary called with 2026-08-02 and 2026-08-03
+2026-03-30 04:29:42,230 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:29:45,730 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 04:29:45,778 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 14:21:11,344 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:21:15,032 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:21:15,100 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 14:23:23,591 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:23:31,775 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:23:31,839 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 14:24:35,189 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-05
+2026-03-30 14:25:03,080 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:25:12,103 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:25:12,196 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 14:35:15,864 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:35:18,875 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:35:18,927 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 14:35:45,607 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:35:50,459 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:35:50,515 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 14:38:13,361 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:38:17,071 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:38:17,123 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 14:38:20,749 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:38:25,489 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:38:25,541 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 14:38:53,935 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:38:57,559 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:38:57,610 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 14:58:15,689 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:58:17,776 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:58:17,808 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 14:59:16,328 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:59:18,309 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 14:59:18,341 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 15:00:25,157 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:00:28,045 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:00:28,077 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 15:01:04,165 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:01:05,956 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:01:05,991 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 15:01:57,083 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:02:00,681 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:02:00,718 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 15:03:51,709 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:03:54,429 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:03:54,460 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 15:05:31,684 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:05:34,087 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:05:34,119 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 15:07:38,331 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:07:49,431 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:08:00,993 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:08:02,845 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:08:02,877 - INFO - fetch_expense_summary called with 2024-08-02 and 2026-08-03
+2026-03-30 15:08:11,826 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:08:11,876 - INFO - fetch_expense_summary called with 2024-08-02 and 2026-08-03
+2026-03-30 15:08:12,453 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 15:08:12,502 - INFO - fetch_expense_summary called with 2024-08-02 and 2026-08-03
+2026-03-30 17:27:45,113 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:27:50,036 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:27:50,087 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:27:53,243 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:27:53,326 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:27:53,979 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:27:54,048 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:27:54,472 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:27:54,542 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:27:54,801 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:27:54,899 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:27:55,063 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:27:55,128 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:27:58,367 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:27:58,425 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:02,261 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:02,310 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:02,784 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:02,861 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:03,135 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:03,220 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:03,390 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:03,478 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:03,714 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:03,787 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:04,010 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:04,082 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:04,253 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:04,320 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:04,494 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:04,566 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:36,824 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:36,892 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:37,172 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:37,251 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:37,440 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:37,511 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:37,687 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:37,756 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:37,983 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:38,057 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:38,233 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:38,295 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:38,472 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:38,555 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:38,729 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:38,803 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:39,013 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:39,083 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:28:39,102 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:28:39,293 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:30:51,194 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:02,456 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:07,511 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:07,569 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:08,111 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:08,178 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:08,468 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:08,539 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:08,801 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:08,873 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:09,108 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:09,174 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:09,472 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:09,548 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:09,819 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:09,890 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:10,247 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:10,313 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:10,521 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:10,600 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:10,804 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:10,868 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:11,157 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:11,230 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:11,580 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:11,649 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:11,934 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:12,003 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:12,315 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:12,391 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:12,603 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:12,669 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:12,967 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:13,042 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:13,307 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:13,383 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:13,634 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:13,704 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:13,984 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:14,055 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:14,284 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:14,360 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:14,748 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:14,819 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:31:15,235 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:31:15,309 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:33:35,257 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:33:39,181 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:33:39,233 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 17:35:17,486 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:35:26,269 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:35:28,402 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:35:48,823 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:35:50,397 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:35:50,454 - INFO - fetch_expense_summary called with 2026-04-08 and 2026-04-03
+2026-03-30 17:36:08,251 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:36:15,357 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:36:19,330 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:36:19,382 - INFO - fetch_expense_summary called with 2026-08-02 and 2026-08-03
+2026-03-30 17:36:25,501 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:36:29,752 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:36:30,313 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:36:30,376 - INFO - fetch_expense_summary called with 2026-08-04 and 2026-08-04
+2026-03-30 17:37:21,960 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:37:25,662 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:37:26,902 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:37:26,953 - INFO - fetch_expense_summary called with 2026-08-02 and 2026-08-03
+2026-03-30 17:37:35,495 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:37:42,152 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:37:44,568 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:37:44,615 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-03
+2026-03-30 17:39:31,704 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:39:38,227 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:40:20,333 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:40:20,397 - INFO - fetch_expense_summary called with 2026-08-02 and 2026-08-03
+2026-03-30 17:40:27,747 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:40:36,349 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:40:39,486 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:40:40,949 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 17:40:41,007 - INFO - fetch_expense_summary called with 2024-08-02 and 2024-08-03
+2026-03-30 18:25:34,509 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 18:25:38,878 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 18:25:38,917 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30
+2026-03-30 18:25:45,030 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 18:56:39,173 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 18:56:44,372 - INFO - fetch_expenses_for_date called with 2026-03-30
+2026-03-30 18:56:44,408 - INFO - fetch_expense_summary called with 2026-03-30 and 2026-03-30

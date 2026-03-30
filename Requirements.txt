@@ -1,0 +1,8 @@
+streamlit==1.55.0
+pandas==2.3.3
+altair==6.0.0
+fastapi==0.135.2
+requests==2.33.0
+pytest==9.0.2
+pydantic==2.12.5
+mysql-connector-python==9.6.0
